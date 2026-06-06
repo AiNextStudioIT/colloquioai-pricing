@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ColloquioAI — Preparati e vinci il colloquio | Prezzi</title>
+  <meta name="description" content="L'AI Coach che ti prepara prima del colloquio e ti guida in tempo reale durante. Prova gratis, nessuna carta.">
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; background: #0a0a0f; color: #f0f0f5; line-height: 1.6; }
+    .container { max-width: 1100px; margin: 0 auto; padding: 0 20px; }
+    
+    /* Hero */
+    .hero { padding: 80px 0 60px; text-align: center; background: linear-gradient(180deg, #0f0f1a 0%, #0a0a0f 100%); }
+    .hero h1 { font-size: 3.2rem; font-weight: 800; margin-bottom: 16px; background: linear-gradient(135deg, #7c5cfc, #3b82f6); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+    .hero .subtitle { font-size: 1.2rem; color: #888; max-width: 650px; margin: 0 auto 32px; }
+    .hero .badge { display: inline-block; background: rgba(124, 92, 252, 0.15); color: #7c5cfc; padding: 6px 16px; border-radius: 100px; font-size: 0.85rem; font-weight: 600; margin-bottom: 20px; border: 1px solid rgba(124, 92, 252, 0.3); }
+    
+    .demo-link { display: inline-flex; align-items: center; gap: 8px; background: #7c5cfc; color: white; padding: 14px 32px; border-radius: 12px; text-decoration: none; font-weight: 600; font-size: 1.05rem; transition: all 0.2s; }
+    .demo-link:hover { background: #6a4be0; transform: translateY(-2px); }
+    .demo-link-secondary { display: inline-flex; align-items: center; gap: 8px; background: transparent; color: #f0f0f5; padding: 14px 32px; border-radius: 12px; text-decoration: none; font-weight: 600; font-size: 1.05rem; border: 1px solid #333; transition: all 0.2s; margin-left: 12px; }
+    .demo-link-secondary:hover { border-color: #7c5cfc; color: #7c5cfc; }
+    .cta-group { margin-top: 24px; }
+    
+    /* Features */
+    .features { padding: 60px 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
+    .feature-card { background: #12121a; border-radius: 16px; padding: 28px; border: 1px solid #1e1e2a; }
+    .feature-card h3 { font-size: 1.1rem; margin-bottom: 10px; }
+    .feature-card p { color: #888; font-size: 0.92rem; }
+    .feature-icon { font-size: 2rem; margin-bottom: 12px; }
+
+    /* Pricing */
+    .pricing-section { padding: 60px 0; }
+    .pricing-section h2 { text-align: center; font-size: 2.2rem; margin-bottom: 48px; }
+    .pricing-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+    .pricing-card { background: #12121a; border-radius: 20px; padding: 32px; border: 1px solid #1e1e2a; position: relative; transition: all 0.2s; }
+    .pricing-card:hover { border-color: #7c5cfc; transform: translateY(-4px); }
+    .pricing-card.popular { border-color: #7c5cfc; background: linear-gradient(180deg, #1a1530 0%, #12121a 100%); }
+    .pricing-card .popular-badge { position: absolute; top: -12px; left: 50%; transform: translateX(-50%); background: #7c5cfc; color: white; padding: 4px 16px; border-radius: 100px; font-size: 0.8rem; font-weight: 600; }
+    .pricing-card .name { font-size: 1.1rem; color: #888; margin-bottom: 8px; }
+    .pricing-card .price { font-size: 2.8rem; font-weight: 800; margin-bottom: 4px; }
+    .pricing-card .description { color: #666; font-size: 0.9rem; margin-bottom: 20px; }
+    .pricing-card ul { list-style: none; margin-bottom: 24px; }
+    .pricing-card ul li { padding: 6px 0; color: #bbb; font-size: 0.92rem; }
+    .pricing-card ul li::before { content: "✓ "; color: #4ade80; }
+    .pricing-card .btn { display: block; text-align: center; background: #7c5cfc; color: white; padding: 12px; border-radius: 12px; text-decoration: none; font-weight: 600; transition: all 0.2s; }
+    .pricing-card .btn:hover { background: #6a4be0; }
+    .pricing-card .btn-outline { display: block; text-align: center; background: transparent; color: #f0f0f5; padding: 12px; border-radius: 12px; text-decoration: none; font-weight: 600; border: 1px solid #333; transition: all 0.2s; }
+    .pricing-card .btn-outline:hover { border-color: #7c5cfc; color: #7c5cfc; }
+
+    /* Demo CTA */
+    .demo-cta { text-align: center; padding: 60px 0; background: linear-gradient(180deg, #0a0a0f 0%, #0f0f1a 50%, #0a0a0f 100%); }
+    .demo-cta h2 { font-size: 2rem; margin-bottom: 12px; }
+    .demo-cta p { color: #888; max-width: 500px; margin: 0 auto 24px; }
+
+    /* Footer */
+    footer { text-align: center; padding: 40px 0; color: #555; font-size: 0.85rem; }
+    footer a { color: #7c5cfc; text-decoration: none; }
+
+    @media (max-width: 768px) {
+      .hero h1 { font-size: 2.2rem; }
+      .features { grid-template-columns: 1fr; }
+      .pricing-grid { grid-template-columns: 1fr; }
+      .demo-link-secondary { margin-left: 0; margin-top: 12px; display: block; }
+    }
+  </style>
+</head>
+<body>
+  <section class="hero">
+    <div class="container">
+      <div class="badge">🔥 Nuovo — AI Live in tempo reale durante il colloquio</div>
+      <h1>L'AI che ti prepara<br>e ti guida in diretta.</h1>
+      <p class="subtitle">
+        Interview Coach ti allena con simulazioni vere prima del colloquio.<br>
+        <strong>AI Live ti suggerisce cosa dire mentre parli</strong> — invisibile al recruiter.
+      </p>
+      <div class="cta-group">
+        <a href="https://app.colloquioai.it" class="demo-link" target="_blank">🎯 Prova gratis — 1 minuto di AI Live</a>
+        <a href="https://colloquioai.it/#video" class="demo-link-secondary" target="_blank">▶ Guarda la demo</a>
+      </div>
+      <p style="margin-top: 16px; color: #555; font-size: 0.9rem;">✦ Nessuna carta di credito ✦ Mac App + WebApp ✦ Italiano e Inglese</p>
+    </div>
+  </section>
+
+  <section class="container features">
+    <div class="feature-card">
+      <div class="feature-icon">🎙️</div>
+      <h3>AI Live in tempo reale</h3>
+      <p>Trascrive mentre parli e ti suggerisce risposte strutturate. Invisibile al recruiter.</p>
+    </div>
+    <div class="feature-card">
+      <div class="feature-icon">🎓</div>
+      <h3>Interview Coach</h3>
+      <p>Simulazioni realistiche con domande reali. Struttura STAR, esempi concreti, chiusure forti.</p>
+    </div>
+    <div class="feature-card">
+      <div class="feature-icon">🖥️</div>
+      <h3>Mac App + WebApp</h3>
+      <p>App notarizzata per Mac o WebApp dal browser. Stessi minuti, stessa potenza.</p>
+    </div>
+  </section>
+
+  <section class="pricing-section">
+    <div class="container">
+      <h2>Scegli il pacchetto per il tuo prossimo colloquio</h2>
+      <p style="text-align:center; color:#666; margin-top: -32px; margin-bottom: 48px;">I minuti non scadono mai. Usali quando vuoi, anche su più colloqui.</p>
+      <div class="pricing-grid">
+        <div class="pricing-card">
+          <div class="name">Quick Start</div>
+          <div class="price">€9,90</div>
+          <div class="description">30 minuti di AI Live</div>
+          <ul>
+            <li>30 min di Live Coach in tempo reale</li>
+            <li>15 domande Voice Coach</li>
+            <li>Trascrizione e suggerimenti AI</li>
+            <li>Nessuna scadenza</li>
+            <li>Valido su Mac App + WebApp</li>
+          </ul>
+          <a href="https://colloquioai.it/download" class="btn-outline" target="_blank">Acquista</a>
+        </div>
+        <div class="pricing-card popular">
+          <div class="popular-badge">Più venduto</div>
+          <div class="name">Standard</div>
+          <div class="price">€19,90</div>
+          <div class="description">1 ora di AI Live</div>
+          <ul>
+            <li>60 min di Live Coach in tempo reale</li>
+            <li>30 domande Voice Coach</li>
+            <li>Trascrizione e suggerimenti AI</li>
+            <li>Nessuna scadenza</li>
+            <li>Valido su Mac App + WebApp</li>
+          </ul>
+          <a href="https://colloquioai.it/download" class="btn" target="_blank">Acquista ora</a>
+        </div>
+        <div class="pricing-card">
+          <div class="name">Power</div>
+          <div class="price">€39,90</div>
+          <div class="description">2 ore di AI Live</div>
+          <ul>
+            <li>120 min di Live Coach in tempo reale</li>
+            <li>60 domande Voice Coach</li>
+            <li>Trascrizione e suggerimenti AI</li>
+            <li>Nessuna scadenza</li>
+            <li>Valido su Mac App + WebApp</li>
+          </ul>
+          <a href="https://colloquioai.it/download" class="btn-outline" target="_blank">Acquista</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="demo-cta">
+    <div class="container">
+      <h2>Pronto per il tuo prossimo colloquio?</h2>
+      <p>Prova gratis 1 minuto di AI Live. Se non ti piace, non paghi nulla.</p>
+      <a href="https://app.colloquioai.it" class="demo-link" target="_blank">🎯 Prova gratis — 1 minuto</a>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container">
+      <p><a href="https://colloquioai.it">ColloquioAI</a> by <a href="https://ainextstudio.it">AI Next Studio</a> &mdash; <a href="https://colloquioai.it/privacy">Privacy</a> &middot; <a href="https://colloquioai.it/termini">Termini</a></p>
+    </div>
+  </footer>
+</body>
+</html>
